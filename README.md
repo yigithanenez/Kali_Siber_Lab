@@ -17,6 +17,7 @@ Kurulum gerektirmez: bağlantıyı açın ve kullanmaya başlayın.
 | **Komut Sıralama**       | Karışık komutları doğru sıraya dizme alıştırmaları                          |
 | **Çözümlü Alıştırmalar** | İpuçlu ve adım adım çözümlü 199 alıştırma                                   |
 | **Görevler**             | Keşiften rapora, kurgusal bir ağ üzerinde çözülen 68 görev                  |
+| **Siber Asistan**        | Bağlama duyarlı çevrimdışı mentor: adım ipuçları, hata teşhisi ve komut anatomisi |
 
 | Masaüstü                          | El Kitabı                           | Görevler                          |
 | --------------------------------- | ----------------------------------- | --------------------------------- |
